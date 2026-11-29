@@ -12,12 +12,6 @@ dependencies:
 
   - mdtraj
 
-  - numpy
-  - pandas
-  - matplotlib
-  - scipy
-  - seaborn
-
   - jupyterlab=4.*
   - notebook=7.*
   - ipywidgets=8.*
@@ -26,3 +20,19 @@ dependencies:
 
   - ipykernel
   - pip
+
+  - mpi4py>=4.0.1,<5
+  - matplotlib>=3.8,<4
+  - scipy>=1.14.1,<2
+  - parmed>=4.2.2,<5
+  - numpy>=1.26.4,<2
+  - pandas>=2.2,<3
+  - seaborn>=0.13,<0.14
+  - tqdm
+  - rich>=13,<16
+
+  - git
+  - pyqt6
+
+  - pip:
+      - gmx_MMPBSA
