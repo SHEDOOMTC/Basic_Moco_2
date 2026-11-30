@@ -6,7 +6,7 @@
 
 ## **Course Overview**
 
-**Basic Moco II** is the second in the **BASIC MOCO SERIES**. Continuing the lessons started in **[Basic Moco I](https://github.com/SHEDOOMTC/Basic_Moco_1)**, **Basic MoCo II** stives to bring the foundational concepts of forcefields and molecular dynamics simulations implemented in both AmberTools and Gromacs. These have been routine workflow from us here at **[RESLAR Labs](https://www.linkedin.com/company/reslar-labs)**.
+**Basic Moco II** is the second in the **BASIC MOCO SERIES**. Continuing the lessons started in **[Basic Moco I](https://github.com/SHEDOOMTC/Basic_Moco_1)**, **Basic MoCo II** strives to bring the foundational concepts of forcefields and molecular dynamics simulations implemented in both AmberTools and Gromacs. These have been routine workflow from us here at **[RESLAR Labs](https://www.linkedin.com/company/reslar-labs)**.
 
 Our goal remain the same: expose the learner to the basics and spur them to go ahead and learn more. A sound foundation in molecular modelling will set the stage for the upward climb. This course is suitable for undergraduate and early-career postgraduate students. As with every of of our courses, we hold that this course is far from being exhaustive; rather, it is an invitation to the endless world of science, computation, modelling and drug discovery.
 
@@ -16,8 +16,7 @@ A very special thanks to **[RESLAR Labs](https://www.linkedin.com/company/reslar
 ## Table of Contents  
 - [Course Requirements](#course-requirements)
 - [Modules](#modules)  
-  - [High Performance Computing (HPC) in Modern Biomolecular Simulations Module](#hpc-in-modern-biomolecular-simulations-module)  
-  - [Advanced Python for Drug Disocvery Module](#advanced-python-for-drug-discovery-module)  
+  - [High Performance Computing (HPC) in Modern Biomolecular Simulations Module](#hpc-in-modern-biomolecular-simulations-module)    
   - [Theory: Molecular Mechanics and Dynamics Module](#theory-molecular-mechanics-and-dynamics-module)
   - [Forcefields and Molecular Dynamics Engine Module](#forcefields-and-molecular-dynamics-engine-module) 
   - [AmberTools and Workflow Module](#ambertools-and-workflow-module)
@@ -32,40 +31,37 @@ A very special thanks to **[RESLAR Labs](https://www.linkedin.com/company/reslar
 
 ## Course Requirements
 
-This is a basic course intended for undergraduate and early-career postgraduate students. As such, the learner is expected to have **basic understanding in Biology and chemistry**. In addition, the details of the hardware, and software requirements including outcomes are available in the **[requirements file](link)**. The learner should also have taken the previous **[Basic MoCo I Course](https://github.com/SHEDOOMTC/Basic_Moco_1)**.
+This is a basic course intended for undergraduate and early-career postgraduate students. As such, the learner is expected to have **basic understanding in Biology and chemistry**. In addition, the details of the hardware, and software requirements including outcomes are available in the **[requirements file](https://github.com/SHEDOOMTC/Basic_Moco_2/blob/main/requirements/Basic_MoCo_II_requirements.pdf)**. The learner should also have taken the previous **[Basic MoCo I Course](https://github.com/SHEDOOMTC/Basic_Moco_1)**.
 
 ## Modules
-The course is divided into **Eight (8) modules**. Each module has a **PDF document** and a **video recording** of the course, as a **YouTube link**.
+The course is divided into **Seven (7) modules**. Each module has a **PDF document** and a **video recording** of the course, as a **YouTube link**.
 
-There is no **capstone project** like in the first course **[Basic MoCo I Course](https://github.com/SHEDOOMTC/Basic_Moco_1)**. This time, the practicals are embedded in Jupyter notebook with solutions provided. The Practicals will follow the workflow in **[AmberTools](https://ambermd.org/AmberTools.php)** and **[Gromacs](https://www.gromacs.org/)** including the trajectory analysis.
+There is no **capstone project** like in the first course **[Basic MoCo I Course](https://github.com/SHEDOOMTC/Basic_Moco_1)**. This time, the practicals are embedded in Jupyter notebook with solutions provided. The Practicals will follow the workflow in **[AmberTools](https://ambermd.org/AmberTools.php)** and **[Gromacs](https://www.gromacs.org/)**, including the trajectory analysis.
 
 ## HPC in Modern Biomolecular Simulations Module
-This continues the **[Basic Linux Module](https://github.com/SHEDOOMTC/Basic_Moco_1)** in the previous course. Understanding the CPU and GPU architecture and how to schedule jobs in the cluster is a powerful skill needed by computational chemists. Most Simulation engines derive efficiency by maximizing the ratio of jobs shared between the CPU and the GPU. Access the **[course video here]()**. The PDF copy of the module is **[here]()**.
-
-## Advanced Python for Drug Disocvery Module
-Training Machine Learning Models on supercomputers requires a good balance of python and bash scripting. Here we introduce **[tensorFlow]()**, **[Pytorch]()** and other architectures for Machine Learning and Deep Learning Architectures. Access the **[course video here]()**. The PDF copy of the module is **[here]()**.
+This continues the **[Basic Linux Module](https://github.com/SHEDOOMTC/Basic_Moco_1)** in the previous course. Understanding the CPU and GPU architecture and how to schedule jobs in the cluster is a powerful skill needed by computational chemists. Most Simulation engines derive efficiency by maximizing the ratio of jobs shared between the CPU and the GPU. Access the **[course video here]()**. The PDF copy of the module is **[here](https://github.com/SHEDOOMTC/Basic_Moco_2/blob/main/Modules/HPC_in_Biomolecular_Simulations.pdf)**.
 
 ## Theory: Molecular Mechanics and Dynamics Module
-Molecular mechanics deals with static strucutures and biomolecules at the level of classical physics. Molecular dynamics introduces an element of motion or trajectory to model the movement of atoms over time. These two tools are indispensable in the sudy of many biomolecular process in the body. Access the **[course video here]()**. The PDF copy of the module is **[here]()**.
+Molecular mechanics deals with static structures and biomolecules at the level of classical physics. Molecular dynamics introduces an element of motion or trajectory to model the movement of atoms over time. These two tools are indispensable in the study of many biomolecular process in the body. Access the **[course video Part A, here](https://youtu.be/Agfu_p5LCcI)** and **[course video Part B, here](https://youtu.be/QJ1y3WUoj1c)**. The PDF copy of the module is **[here](https://github.com/SHEDOOMTC/Basic_Moco_2/blob/main/Modules/Introduction_to_Molecular_Dynamics.pdf)**.
 
 ## Forcefields, and Molecular Dynamics Engine Module
-To describe chemical structures in molecular mechanics and dynamics, we need mathematical functions that will accurately model the potential energy functions. These define how atoms interact within (bonded) and between (non-bonded) structures. Access the **[course video here]()**. The PDF copy of the module is **[here]()**
+To describe chemical structures in molecular mechanics and dynamics, we need mathematical functions that will accurately model the potential energy functions. These define how atoms interact within (bonded) and between (non-bonded) structures. Access the **[course video here](https://youtu.be/jI7JgqrM444)**. The PDF copy of the module is **[here](https://github.com/SHEDOOMTC/Basic_Moco_2/blob/main/Modules/Force_Fields.pdf)**
 
 ## AmberTools and Workflow Module
-**[AmberTools](https://ambermd.org/AmberTools.php)** is a freely available suite of programs used for preparing, simulating, and analysing biomolecular systems. It forms part of the AMBER software package and supports molecular mechanics, molecular dynamics, and free-energy calculations. AmberTools includes utilities such as **tleap** for system preparation, **cpptraj** for trajectory analysis, and **MMPBSA.py** for binding free-energy estimation. Access the **[course video here]()**. The PDF copy of the module is **[here]()**
+**[AmberTools](https://ambermd.org/AmberTools.php)** is a freely available suite of programs used for preparing, simulating, and analysing biomolecular systems. It forms part of the AMBER software package and supports molecular mechanics, molecular dynamics, and free-energy calculations. AmberTools includes utilities such as **tleap** for system preparation, **cpptraj** for trajectory analysis, and **MMPBSA.py** for binding free-energy estimation. Access the **[course video here](https://youtu.be/LHwgU528ZZc)**. The PDF copy of the module is **[here](https://github.com/SHEDOOMTC/Basic_Moco_2/blob/main/Modules/Amber_and_Amber_Tools.pdf)**
 
 ## Gromacs Engine and Workflow Module
-**[GROMACS (GROningen MAchine for Chemical Simulations)](https://www.gromacs.org/)** is a high-performance, Open-source molecular dynamics simulation engine widely used for studying biomolecules such as proteins, nucleic acids, lipids, and small molecules. GROMACS is optimised for speed and efficiency on CPUs and GPUs, making it suitable for large-scale simulations. Access the **[course video here]()**. The PDF copy of the module is **[here]()**
+**[GROMACS (GROningen MAchine for Chemical Simulations)](https://www.gromacs.org/)** is a high-performance, Open-source molecular dynamics simulation engine widely used for studying biomolecules such as proteins, nucleic acids, lipids, and small molecules. GROMACS is optimised for speed and efficiency on CPUs and GPUs, making it suitable for large-scale simulations. Access the **[course video here](https://youtu.be/F5vBPSspE1I)**. The PDF copy of the module is **[here](https://github.com/SHEDOOMTC/Basic_Moco_2/blob/main/Modules/Gromacs_Tools.pdf)**.
 
 ## Analysis of Molecular Dynamics Simulation Run Module
-The trajectory is usually an important output of a molecular dynamics run. Here, we will explore the use of **[CPPTRAJ]()** and **[GMX ](https://manual.gromacs.org/current/onlinehelp/gmx.html)** to analyze trajectories from both **[AmberTools](https://ambermd.org/AmberTools.php)** and **[GROMACS](https://www.gromacs.org/)** engine respectively. 
+The trajectory is usually an important output of a molecular dynamics run. Here, we will explore the use of **[CPPTRAJ](https://github.com/Amber-MD/cpptraj)** and **[GMX](https://manual.gromacs.org/current/onlinehelp/gmx.html)** to analyze trajectories from both **[AmberTools](https://ambermd.org/AmberTools.php)** and **[GROMACS](https://www.gromacs.org/)** engine respectively. 
 
-For the use of **[CPPTRAJ]()**, access the **[course video here]()** and the PDF copy **[here]()**.  
+For the use of **[CPPTRAJ](https://github.com/Amber-MD/cpptraj)**, access the **[course video here](https://youtu.be/RRdj8Y5uH7E)** and the PDF copy **[here](https://github.com/SHEDOOMTC/Basic_Moco_2/blob/main/Modules/Analysis_Molecular_Simulation_Run_Amber.pdf)**.  
 
-For the use of **[GMX ](https://manual.gromacs.org/current/onlinehelp/gmx.html)**, access the **[course video here]()** and the PDF copy **[here]()**.  
+For the use of **[GMX ](https://manual.gromacs.org/current/onlinehelp/gmx.html)**, access the **[course video here](https://youtu.be/NyBrRlwLT_g)** and the PDF copy **[here](https://github.com/SHEDOOMTC/Basic_Moco_2/blob/main/Modules/MD_Analysis_Gromacs_.pdf)**.  
 
 ## Free Energy Computation Module
-Free energy computation is a computational technique used to estimate the thermodynamic stability of molecular systems and the binding affinity between biomolecules, such as proteins and ligands. It quantifies the change in Gibbs free energy associated with molecular interactions or conformational changes. Common methods include **[MMG/PBSA (Molecular Mechanics Generalized Born/Poisson-Boltzmann Surface Area)](https://doi.org/10.1517/17460441.2015.1032936)**, **[Thermodynamic Integration (TI)]()**, **[Free Energy Perturbation (FEP)]()** and many other enhanced sampling techniques such as **[Umbrella Sampling]()**.
+Free energy computation is a computational technique used to estimate the thermodynamic stability of molecular systems and the binding affinity between biomolecules, such as proteins and ligands. It quantifies the change in Gibbs free energy associated with molecular interactions or conformational changes. Common methods include **[MMG/PBSA (Molecular Mechanics Generalized Born/Poisson-Boltzmann Surface Area)](https://doi.org/10.1517/17460441.2015.1032936)**, **[Thermodynamic Integration (TI)]()**, **[Free Energy Perturbation (FEP)]()** and many other enhanced sampling techniques such as **[Umbrella Sampling]()**. Access the **[course video here](https://youtu.be/TKATZ7dvyCQ)** and the PDF copy of the module is **[here](https://github.com/SHEDOOMTC/Basic_Moco_2/blob/main/Modules/Free_Energy_Computation.pdf)**. 
 
 Here **[MMG/PBSA (Molecular Mechanics Generalized Born/Poisson-Boltzmann Surface Area)]()** implemented in **[AmberTools](https://ambermd.org/AmberTools.php)**, **[gmx_MMPBSA](https://github.com/Valdes-Tresanco-MS/gmx_MMPBSA)** and **[Umbrella Sampling]()** both implemented in **[GROMACS](https://www.gromacs.org/)** will be treated in the Practical sections [Practicals](#practicals).
 
