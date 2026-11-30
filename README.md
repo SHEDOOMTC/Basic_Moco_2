@@ -161,7 +161,7 @@ jupyter-notebook Practicals_Umbrella_Sampling.ipynb
 ```
 
 ## Frequently Asked Questions (FAQs)
-We have provided a list of questions you might encounter as you interact with this course and the right responses. See **[here]()**
+We have provided a list of questions you might encounter as you interact with this course and the right responses. See **[here](https://github.com/SHEDOOMTC/Basic_Moco_2/blob/main/FAQ.md)**
 
 ## References
 The list of references is very long and mostly provided at the end of the pdf copy of each module. The series of tutorials in **[AmberTools](https://ambermd.org/tutorials/)**, **[gromacs by Professor Lemkul](http://www.mdtutorials.com/gmx/)** and the **[Bioexcel team](https://tutorials.gromacs.org/)** are great reference tools in this regards.
