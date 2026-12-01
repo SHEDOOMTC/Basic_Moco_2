@@ -102,7 +102,7 @@ mkdir AmberTools_analysis && cd AmberTools_analysis
 # Copy the Jupyter Notebook file into your working directory
 cp ../Practicals_AmberTools_analysis.ipynb .
 #Launch the associated Jupyter Notebook
-jupyter-notebook Practicals_AmberTools_Analysis.ipynb
+jupyter-notebook Practicals_AmberTools_analysis.ipynb
 ```
 
 **For MMG/PBSA**
@@ -143,7 +143,7 @@ jupyter-notebook Practicals_gmx_analysis.ipynb
 **For MMG/PBSA**
 ```bash
 # Create a folder for each run
-mkdir mmgbsa_gmx_run && cd mmgbsa_gmx__run
+mkdir gmx_mmgbsa && cd gmx_mmgbsa
 # Copy the Jupyter Notebook file into your working directory
 cp ../Practical_gmx_mmgbsa.ipynb .
 #Launch the associated Jupyter Notebook
