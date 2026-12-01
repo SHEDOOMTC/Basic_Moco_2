@@ -68,7 +68,7 @@ Here **[MMG/PBSA (Molecular Mechanics Generalized Born/Poisson-Boltzmann Surface
 ## Practicals
 There is no **capstone project** like in the first course **[Basic MoCo I Course](https://github.com/SHEDOOMTC/Basic_Moco_1)**. This time, the practicals are embedded in Jupyter notebook with solutions provided. The Practicals will follow the workflow in **[AmberTools](https://ambermd.org/AmberTools.php)** and **[Gromacs](https://www.gromacs.org/)** including the trajectory analysis for both.
 
-# Usage
+## Usage
 
 To run the Practicals:
 
@@ -78,7 +78,7 @@ git clone https://github.com/SHEDOOMTC/Basic_Moco_2.git && cd Basic_Moco_2
 ```
 **For each of the tutorial, there is a reference folder suffixed with "done" that contains the simulations already done. The learner can just make a copy into their working directory.**
 
-## For AmberTools
+### For AmberTools
 ```bash
 conda env create --name AmberTools --file environment_amber.yml
 conda activate AmberTools
@@ -115,7 +115,7 @@ cp ../Practicals_AmberTools_mmgbsa.ipynb .
 jupyter-notebook Practicals_AmberTools_mmgbsa.ipynb
 ```
 
-## For Gromacs
+### For Gromacs
 ```bash
 conda env create --name gromacs --file environment_gmx.yml
 conda activate gromacs
