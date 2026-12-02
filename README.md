@@ -66,7 +66,7 @@ Free energy computation is a computational technique used to estimate the thermo
 Here **[MMG/PBSA (Molecular Mechanics Generalized Born/Poisson-Boltzmann Surface Area)](https://doi.org/10.1517/17460441.2015.1032936)** implemented in **[AmberTools](https://ambermd.org/AmberTools.php)**, **[gmx_MMPBSA](https://github.com/Valdes-Tresanco-MS/gmx_MMPBSA)** and **[Umbrella Sampling](http://www.mdtutorials.com/gmx/umbrella/index.html)** both implemented in **[GROMACS](https://www.gromacs.org/)** will be treated in the Practical sections [Practicals](#practicals).
 
 ## Practicals
-There is no **capstone project** like in the first course **[Basic MoCo I Course](https://github.com/SHEDOOMTC/Basic_Moco_1)**. This time, the practicals are embedded in Jupyter notebook with solutions provided. The Practicals will follow the workflow in **[AmberTools](https://ambermd.org/AmberTools.php)** and **[Gromacs](https://www.gromacs.org/)** including the trajectory analysis for both.
+There is no **capstone project** like in the first course **[Basic MoCo I Course](https://github.com/SHEDOOMTC/Basic_Moco_1)**. This time, the practicals are embedded in Jupyter notebooks (**[Practical_Notebooks](https://github.com/SHEDOOMTC/Basic_Moco_2/tree/9459a057b5ae060ac27fa3b95cbd572a59558695/Practical_Notebooks)** folder) with solutions provided. The Practicals will follow the workflow in **[AmberTools](https://ambermd.org/AmberTools.php)** and **[Gromacs](https://www.gromacs.org/)** including the trajectory analysis for both.
 
 ## Usage
 
@@ -88,7 +88,7 @@ conda activate AmberTools
 # Create a folder for each run
 mkdir AmberTools_run && cd AmberTools_run
 # Copy the Jupyter Notebook file into your working directory
-cp ../Practicals_AmberTools.ipynb .
+cp ../Practical_Notebooks/Practicals_AmberTools.ipynb .
 #Launch the associated Jupyter Notebook
 jupyter-notebook Practicals_AmberTools.ipynb
 ```
@@ -100,7 +100,7 @@ jupyter-notebook Practicals_AmberTools.ipynb
 # Create a folder for each run
 mkdir AmberTools_analysis && cd AmberTools_analysis
 # Copy the Jupyter Notebook file into your working directory
-cp ../Practicals_AmberTools_analysis.ipynb .
+cp ../Practical_Notebooks/Practicals_AmberTools_analysis.ipynb .
 #Launch the associated Jupyter Notebook
 jupyter-notebook Practicals_AmberTools_analysis.ipynb
 ```
@@ -110,7 +110,7 @@ jupyter-notebook Practicals_AmberTools_analysis.ipynb
 # Create a folder for each run
 mkdir mmgbsa_run && cd mmgbsa_run
 # Copy the Jupyter Notebook file into your working directory
-cp ../Practicals_AmberTools_mmgbsa.ipynb .
+cp ../Practical_Notebooks/Practicals_AmberTools_mmgbsa.ipynb .
 #Launch the associated Jupyter Notebook
 jupyter-notebook Practicals_AmberTools_mmgbsa.ipynb
 ```
@@ -125,7 +125,7 @@ conda activate gromacs
 # Create a folder for each run
 mkdir gromacs_run && cd gromacs_run
 # Copy the Jupyter Notebook file into your working directory
-cp ../Practical_Gromacs.ipynb .
+cp ../Practical_Notebooks/Practical_Gromacs.ipynb .
 #Launch the associated Jupyter Notebook
 jupyter-notebook Practicals_Gromacs.ipynb
 ```
@@ -135,7 +135,7 @@ jupyter-notebook Practicals_Gromacs.ipynb
 # Create a folder for each run
 mkdir gmx_analysis && cd gmx_analysis
 # Copy the Jupyter Notebook file into your working directory
-cp ../Practical_gmx_analysis.ipynb .
+cp ../Practical_Notebooks/Practical_gmx_analysis.ipynb .
 #Launch the associated Jupyter Notebook
 jupyter-notebook Practicals_gmx_analysis.ipynb
 ```
@@ -145,7 +145,7 @@ jupyter-notebook Practicals_gmx_analysis.ipynb
 # Create a folder for each run
 mkdir gmx_mmgbsa && cd gmx_mmgbsa
 # Copy the Jupyter Notebook file into your working directory
-cp ../Practical_gmx_mmgbsa.ipynb .
+cp ../Practical_Notebooks/Practical_gmx_mmgbsa.ipynb .
 #Launch the associated Jupyter Notebook
 jupyter-notebook Practicals_gmx_mmgbsa.ipynb
 ```
@@ -155,7 +155,7 @@ jupyter-notebook Practicals_gmx_mmgbsa.ipynb
 # Create a folder for each run
 mkdir umbrella && cd umbrella
 # Copy the Jupyter Notebook file into your working directory
-cp ../Practical_Umbrella_Sampling.ipynb .
+cp ../Practical_Notebooks/Practical_Umbrella_Sampling.ipynb .
 #Launch the associated Jupyter Notebook
 jupyter-notebook Practicals_Umbrella_Sampling.ipynb
 ```
