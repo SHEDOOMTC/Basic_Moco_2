@@ -164,6 +164,18 @@ jupyter-notebook Practicals_Umbrella_Sampling.ipynb
 We have provided a list of questions you might encounter as you interact with this course and the right responses. See **[here](https://github.com/SHEDOOMTC/Basic_Moco_2/blob/main/FAQ.md)**
 
 ## Citation
+
+If you use this course in your research, please cite it as:
+
+```bibtex
+@online{Basic_Moco_2,
+  author = {Shadrach Eze, Nnemolisa Stephen, Munachi Elekwa, Ignatius Satuku, Oluyemi Wande, and Adeniyi Adewumi},
+  title = {Basic\_Moco\_2},
+  year = {2026},
+  url = {https://github.com/SHEDOOMTC/Basic_Moco_2},
+  note = {Accessed: 2026-12-02}
+}
+```
 If you use this tutorial, please cite as **Eze, S., Nnemolisa, S., Munachi, E., Ignatius, S., Oluyemi, W., & Adeniyi, A. (2026, yyyyy). SHEDOOMTC/yyyyy Zenodo.**
 
 ## Extra Resources
