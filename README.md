@@ -176,7 +176,6 @@ If you use this course in your research, please cite it as:
   note = {Accessed: 2026-12-02}
 }
 ```
-If you use this tutorial, please cite as **Eze, S., Nnemolisa, S., Munachi, E., Ignatius, S., Oluyemi, W., & Adeniyi, A. (2026, yyyyy). SHEDOOMTC/yyyyy Zenodo.**
 
 ## Extra Resources
 The list of references is very long and mostly provided at the end of the pdf copy of each module. The series of tutorials in **[AmberTools](https://ambermd.org/tutorials/)**, **[gromacs by Professor Lemkul](http://www.mdtutorials.com/gmx/)** and the **[Bioexcel team](https://tutorials.gromacs.org/)** are great reference tools in this regards.
